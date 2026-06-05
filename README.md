@@ -1,10 +1,10 @@
-# **Python_Security_Tools
-# **DISCLAIMER
+# **Python_Security_Tools**
+# **DISCLAIMER**
 Security tools built using python for ethical use only
 
-## **Usage
+## **Usage**
 ---
-## **Port Scanner
+## **Port Scanner**
 ### Scan all ports on a target with 500 threads
 ```bash
 python3 fast_scan.py 192.168.56.101
@@ -32,7 +32,7 @@ python3 fast_scan.py 192.168.56.101 -p 21,22,80,445
 ```
 
 
-## **Subdomain Enumerator
+## **Subdomain Enumerator**
 ### Need a wordlist first
 ```bash
 wget https://raw.githubusercontent.com/danielmiessler/SecLists/master/Discovery/DNS/subdomains-top1million-5000.txt
@@ -44,7 +44,7 @@ python3 subdomain_enum.py -d example.com -w subdomains-top1million-5000.txt -t 1
 ```
 
 
-## **Hash Identifier
+## **Hash Identifier**
 ### Identify a single hash
 ```bash
 python3 hash_identify.py 5f4dcc3b5aa765d61d8327deb882cf99
